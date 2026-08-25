@@ -1,0 +1,10 @@
+[
+  {
+    "repo_url": "https://github.com/karpathy/nanoGPT.git",
+    "branch": "master"
+  },
+  {
+    "repo_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory.git",
+    "branch": "main"
+  }
+]

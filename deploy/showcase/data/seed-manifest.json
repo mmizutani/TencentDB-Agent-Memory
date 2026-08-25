@@ -1,0 +1,48 @@
+{
+  "team": {
+    "name": "developer-01",
+    "description": "Software delivery pipeline team: product, architecture, implementation, review, QA, release, SRE, and agent-ops roles."
+  },
+  "wiki": {
+    "name": "team-docs-01",
+    "allocate_to": [
+      "Product Manager",
+      "Requirements Scout",
+      "Feature Planner",
+      "Implementation Builder",
+      "Release Manager",
+      "SRE",
+      "System Architect",
+      "Agentic System Engineer"
+    ]
+  },
+  "codegraphs": [
+    {
+      "repo_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory.git",
+      "branch": "main",
+      "allocate_to": ["Code Reviewer", "Implementation Builder", "System Architect", "Agentic System Engineer"]
+    },
+    {
+      "repo_url": "https://github.com/karpathy/nanoGPT.git",
+      "branch": "master",
+      "allocate_to": ["Agentic System Engineer"]
+    }
+  ],
+  "skills": [
+    { "file": "prd-essentials.md", "owner_agent": "Product Manager" },
+    { "file": "structured-brainstorm.md", "owner_agent": "Product Manager" },
+    { "file": "research-brief-format.md", "owner_agent": "Requirements Scout" },
+    { "file": "adr-process.md", "owner_agent": "System Architect" },
+    { "file": "design-spec-documentation.md", "owner_agent": "System Architect" },
+    { "file": "prototype-protocol.md", "owner_agent": "Implementation Builder" },
+    { "file": "impact-first-coding.md", "owner_agent": "Implementation Builder" },
+    { "file": "code-review-guidelines.md", "owner_agent": "Code Reviewer" },
+    { "file": "comprehensive-code-review.md", "owner_agent": "Code Reviewer" },
+    { "file": "bug-triage-playbook.md", "owner_agent": "QA Engineer" },
+    { "file": "e2e-test-automation.md", "owner_agent": "QA Engineer" },
+    { "file": "release-checklist.md", "owner_agent": "Release Manager" },
+    { "file": "incident-response-protocol.md", "owner_agent": "SRE" },
+    { "file": "agent-loadout-design.md", "owner_agent": "Agentic System Engineer" },
+    { "file": "subagent-orchestration.md", "owner_agent": "Agentic System Engineer" }
+  ]
+}
